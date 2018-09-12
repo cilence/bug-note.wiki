@@ -1,4 +1,4 @@
-记录在老式CPU上无法运行tensorflow的问题
+
 
 环境：cpu酷睿2 windows10系统
 
